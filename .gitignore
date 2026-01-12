@@ -1,0 +1,41 @@
+# D-3 Reversed Project .gitignore
+
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.env
+
+# Arduino/ESP32
+*.elf
+*.bin
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# IDE
+.idea/
+*.code-workspace
+
+# Captures (may contain large files)
+captures/*.bin
+captures/*.raw
+
+# Logs
+*.log
+
+# Keep .vscode for project settings
+!.vscode/

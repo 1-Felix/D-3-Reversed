@@ -1,0 +1,17 @@
+{
+  "files.associations": {
+    "*.ino": "cpp"
+  },
+  "C_Cpp.default.includePath": [
+    "${workspaceFolder}/**",
+    "${env:HOME}/.platformio/packages/framework-arduinoespressif32/cores/esp32/**",
+    "${env:HOME}/.platformio/packages/framework-arduinoespressif32/libraries/**",
+    "${env:HOME}/.platformio/packages/toolchain-xtensa-esp32/xtensa-esp32-elf/include/**"
+  ],
+  "C_Cpp.default.defines": ["ARDUINO=10819", "ESP32", "ESP_PLATFORM"],
+  "python.defaultInterpreterPath": "python",
+  "platformio-ide.useBuiltinPIOCore": true,
+  "terminal.integrated.defaultProfile.windows": "Command Prompt",
+  "files.trimTrailingWhitespace": true,
+  "editor.formatOnSave": true
+}

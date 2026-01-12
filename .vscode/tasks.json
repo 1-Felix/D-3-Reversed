@@ -1,0 +1,81 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "PlatformIO: Build Signal Capture",
+      "type": "platformio",
+      "task": "Build (signal_capture)",
+      "problemMatcher": ["$platformio"],
+      "group": "build"
+    },
+    {
+      "label": "PlatformIO: Build SwanLink Tool",
+      "type": "platformio",
+      "task": "Build (swanlink_tool)",
+      "problemMatcher": ["$platformio"],
+      "group": "build"
+    },
+    {
+      "label": "PlatformIO: Upload Signal Capture",
+      "type": "platformio",
+      "task": "Upload (signal_capture)",
+      "problemMatcher": ["$platformio"],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "PlatformIO: Upload SwanLink Tool",
+      "type": "platformio",
+      "task": "Upload (swanlink_tool)",
+      "problemMatcher": ["$platformio"],
+      "group": "build"
+    },
+    {
+      "label": "PlatformIO: Monitor",
+      "type": "platformio",
+      "task": "Monitor (signal_capture)",
+      "problemMatcher": [],
+      "group": "test",
+      "presentation": {
+        "reveal": "always",
+        "focus": true,
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "PlatformIO: Clean",
+      "type": "platformio",
+      "task": "Clean",
+      "problemMatcher": ["$platformio"],
+      "group": "build"
+    },
+    {
+      "label": "Python: Analyze Known Packets",
+      "type": "shell",
+      "command": "python tools/packet_analyzer.py --known",
+      "group": "test",
+      "problemMatcher": [],
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": false,
+        "panel": "shared"
+      }
+    },
+    {
+      "label": "Python: Compare Jogress Packets",
+      "type": "shell",
+      "command": "python tools/packet_analyzer.py --compare 0x02A00781 0x2DE00781",
+      "group": "test",
+      "problemMatcher": [],
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": false,
+        "panel": "shared"
+      }
+    }
+  ]
+}
