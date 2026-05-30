@@ -1,6 +1,8 @@
-# The D-3 Engineering Manual: A-Com Communications
+# The D-3 Engineering Manual: DMComm 16-bit Communications
 
 This manual breaks down the "Why" and "How" of our D-3 connection project. We will cover the fundamental physics, the digital logic, and the software engineering required to bridge a modern ESP32 with a vintage 2000s toy.
+
+> **Note:** This implementation is inspired by the [DMComm Project](https://dmcomm.github.io/) by BladeSabre.
 
 ---
 
